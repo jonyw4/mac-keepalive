@@ -4,6 +4,8 @@
 
 Mantenha o Mac acordado enquanto uma tarefa termina. Uma xícara na barra de menus mostra o estado da sessão. O app funciona offline e não ocupa espaço no Dock.
 
+O painel aparece na primeira abertura. Se o ícone ficar escondido, abra o app de novo pelo Finder ou Spotlight. Fechar a janela mantém o app ativo na barra.
+
 ## Como usar
 
 - **Clique** para abrir o painel e ligar ou desligar a sessão.
